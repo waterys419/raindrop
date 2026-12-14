@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Raindrop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="top-toolbar">
+    <div id="app-title">Raindrop</div>
+    <button id="add-pane-btn" title="Add another pane">+ Add Pane</button>
+    <div id="hint">Drag items between panes to move &middot; hold Ctrl while dropping to copy</div>
+  </div>
+  <div id="favorites-bar">
+    <span id="favorites-label">Favorites:</span>
+    <div id="favorites-list"></div>
+    <button id="add-favorite-btn" title="Save the active pane's folder as a favorite">+ Add Favorite</button>
+  </div>
+  <div id="panes-container"></div>
+  <div id="context-menu" class="context-menu hidden"></div>
+  <script src="renderer.js"></script>
+</body>
+</html>

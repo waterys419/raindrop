@@ -1,0 +1,13 @@
+{
+  "name": "raindrop",
+  "productName": "Raindrop",
+  "version": "1.0.0",
+  "description": "Multi-pane file manager with drag-and-drop between panes",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

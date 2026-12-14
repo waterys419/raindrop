@@ -1,0 +1,7 @@
+node_modules/
+*.log
+shot.png
+debugstart.ps1
+extract.ps1
+install.ps1
+screenshot.ps1
